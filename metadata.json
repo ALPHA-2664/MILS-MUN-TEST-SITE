@@ -1,0 +1,6 @@
+{
+  "name": "MISMUN 2026–2027 Official Registration Portal",
+  "description": "Official Model United Nations registration portal for MISMUN 2026–2027 (4–6 February 2027) with 4-step delegate registration, InstaPay payment proof upload, Google Apps Script Drive & Sheets integration, and Admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

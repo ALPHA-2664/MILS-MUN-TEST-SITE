@@ -1,0 +1,27 @@
+[
+  {
+    "fullName": "Nour El-Din Ahmed",
+    "email": "nour.ahmed@example.com",
+    "phoneNumber": "+201012345678",
+    "dateOfBirth": "2008-05-14",
+    "emergencyContact": "Ahmed Mostafa - +201009998888",
+    "schoolName": "Modern International School",
+    "gradeLevel": "Grade 11",
+    "allergies": "None",
+    "hasPreviousMun": true,
+    "munCount": "2-3 conferences",
+    "conferencesList": "Cairo MUN 2025",
+    "committeesList": "UNSC",
+    "positionsList": "Delegate of Egypt",
+    "ticketPrice": 1200,
+    "paymentMethod": "InstaPay",
+    "receiptFileName": "instapay_screenshot.jpg",
+    "receiptFileSize": 145000,
+    "receiptBase64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=",
+    "confirmedAccuracy": true,
+    "id": "MILSMUN-2027-349911",
+    "submissionDate": "2026-11-03T14:36:28.254Z",
+    "receiptDriveLink": "Pending Google Apps Script connection (stored in MILSMUN portal)",
+    "status": "PENDING PAYMENT VERIFICATION"
+  }
+]
